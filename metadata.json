@@ -1,0 +1,6 @@
+{
+  "name": "PlayVerse",
+  "description": "The Operating System for Campus Sports. Manage matches, tournaments, team brackets, campus ground bookings, and real-time statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

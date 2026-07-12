@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Glow Effect / Shadow -->
+    <path
+        android:pathData="M 34,30 L 74,30 C 74,30 78,55 74,65 C 70,75 54,84 54,84 C 54,84 38,75 34,65 C 30,55 34,30 34,30 Z"
+        android:fillColor="#2210B981" />
+
+    <!-- Main Shield -->
+    <path
+        android:pathData="M 36,32 L 72,32 C 72,32 75.6,54.5 72,63.5 C 68.4,72.5 54,80.6 54,80.6 C 54,80.6 39.6,72.5 36,63.5 C 32.4,54.5 36,32 36,32 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#10B981">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="72"
+                android:endY="80.6"
+                android:startX="36"
+                android:startY="32"
+                android:type="linear">
+                <item android:color="#2010B981" android:offset="0.0" />
+                <item android:color="#0010B981" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Stylized V -->
+    <path
+        android:pathData="M 44,40 L 50,40 L 54,58 L 58,40 L 64,40 L 57,66 L 51,66 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="64"
+                android:endY="66"
+                android:startX="44"
+                android:startY="40"
+                android:type="linear">
+                <item android:color="#FFFFFF" android:offset="0.0" />
+                <item android:color="#E2E8F0" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing Star at the Top Center of the Shield -->
+    <path
+        android:pathData="M 54,23 L 55.5,26.5 L 59,26.5 L 56.2,28.5 L 57.3,32 L 54,29.8 L 50.7,32 L 51.8,28.5 L 49,26.5 L 52.5,26.5 Z"
+        android:fillColor="#F59E0B" />
+</vector>
